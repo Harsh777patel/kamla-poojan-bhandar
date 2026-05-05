@@ -1,0 +1,114 @@
+# # Dependencies
+# node_modules/
+# pnpm-lock.yaml
+# package-lock.json
+# yarn.lock
+# .pnp
+# .pnp.js
+
+# # Production builds
+# dist/
+# build/
+# out/
+# *.tsbuildinfo
+
+# Environment variables (sensitive data)
+.env
+# .env.local
+# .env.development.local
+# .env.test.local
+# .env.production.local
+
+# # IDE and Editor
+# .vscode/
+# .idea/
+# *.swp
+# *.swo
+# *~
+# .DS_Store
+# *.sublime-project
+# *.sublime-workspace
+# .prettierignore
+
+# # OS files
+# Thumbs.db
+# .DS_Store
+# .AppleDouble
+# .LSOverride
+# ._*
+
+# # Logs
+# logs/
+# *.log
+# npm-debug.log*
+# yarn-debug.log*
+# yarn-error.log*
+# pnpm-debug.log*
+
+# # Runtime data
+# pids/
+# *.pid
+# *.seed
+# *.pid.lock
+
+# # Coverage reports
+# coverage/
+# .nyc_output/
+
+# # Temporary files
+# tmp/
+# temp/
+# *.tmp
+# .cache/
+# .parcel-cache/
+
+# # Turbo build cache
+# .turbo/
+
+# # Vite cache
+# .vite/
+
+# # Next.js cache
+# .next/
+
+# # Rollup cache
+# .rollup.cache/
+
+# # Monorepo
+# .pnpm-debug.log
+
+# # MongoDB
+# .mongodb/
+# mongodb-data/
+# dump/
+
+# # Razorpay & Twilio (local test files)
+# .razorpay-test/
+# .twilio-test/
+
+# # API generated files (usually committed, but can be local)
+# # Uncomment if you generate these locally
+# # lib/api-client-react/src/generated/
+# # lib/api-zod/src/generated/
+
+# # Docker
+# .dockerignore
+# docker-compose.override.yml
+
+# # Build artifacts
+# artifacts/api-server/dist/
+# artifacts/kamla-poojan/dist/
+
+# # Database files
+# *.db
+# *.sqlite
+# *.sqlite3
+
+# # Local development scripts
+# local-run.sh
+# start-servers.sh
+
+# # Miscellaneous
+# .env.example.* # But keep .env.example
+# !.env.example
+node_modules

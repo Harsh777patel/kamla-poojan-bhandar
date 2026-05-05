@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Kamla Poojan Bhandar"
+version = "1.0.0"
+id = "artifacts/kamla-poojan"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22731
+
+[services.development]
+run = "pnpm --filter @workspace/kamla-poojan run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/kamla-poojan", "run", "build" ]
+publicDir = "artifacts/kamla-poojan/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22731"
+BASE_PATH = "/"
